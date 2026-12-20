@@ -1,0 +1,609 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 4px 140px;
+    background-color: rgb(245,243,255);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.logo img{
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+}
+.nav{
+    display: flex;
+    gap: 32px;
+    transition: 0.3s;
+}
+.nav:hover{
+background-color: rgb(245,243,255);
+transform: translateY(-5px);
+}
+.nav a{
+    text-decoration: none;
+    color: rgb(50,50,50);
+}
+.card{
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 80px 140px;
+}
+.product-image{
+    width: 50%;
+    padding: 20px;
+    border: 2px solid rgb(220,220,220);
+    border-radius: 20px;
+}
+.product-image img{
+    width: 100%;
+    height: 480px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+.product-info{
+    width: 50%;
+}
+.tags{
+    display: flex;
+    gap: 12px;
+}
+.tags div{
+    padding: 8px 16px;
+    border-radius: 50px;
+    background-color: rgb(166,132,255);
+    color: white;
+}
+.product-info h1{
+    font-size: 48px;
+}
+.product-info h1 span{
+    color: rgb(140,82,255);
+}
+.product-info p{
+    line-height: 1.7;
+}
+.price{
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+.price h2{
+    font-size: 36px;
+}
+.old-price{
+    font-size: 22px;
+    text-decoration: line-through;
+}
+.save{
+    padding: 6px 12px;
+    border-radius: 50px;
+    background-color: rgb(255,226,226);
+    color: red;
+}
+.product-info button{
+    width: 100%;
+    padding: 18px;
+    margin-bottom: 16px;
+    border: none;
+    border-radius: 50px;
+    background-color: rgb(140,82,255);
+    color: white;
+}
+.product-info .Pay{
+    background-color: white;
+    color: black;
+    border: 2px solid rgb(220,220,220);
+}
+.product-info button:hover{
+    background-color: rgb(245,243,255);
+    color: rgb(140,82,255);
+    transition: 0.3s;
+}
+.features-header {
+    text-align: center;
+    padding: 90px 20px 75px;
+}
+
+.features-header h2 {
+    margin: 0 0 22px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 42px;
+    color: rgb(51, 51, 51);
+}
+
+.features-header h2 span {
+    color: rgb(142, 81, 255);
+}
+
+.features-header p {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 22px;
+    color: rgb(51, 51, 51);
+}
+body {
+    background-color: rgb(247, 245, 254);
+}
+.features-container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.feature-card {
+    background-color: rgb(255, 255, 255);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    width: calc((100% - 50px) / 3);
+    height: 29%;
+    padding: 22px;
+    box-sizing: border-box;
+    border: 1px solid rgb(237, 233, 254);
+    border-radius: 22px;
+}
+
+.feature-icon {
+    width: 60px;
+    height: 60px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    text-align: center;
+    margin-bottom: 25px;
+    transition: 0.3s;
+}
+
+.feature-icon img {
+    width: 25px;
+    height: 25px;
+    margin-top: 17px;
+}
+
+.feature-card > div:nth-child(2) {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 17px;
+    color: rgb(115, 85, 160);
+    margin-bottom: 12px;
+}
+
+.feature-card h3 {
+    font-size: 23px;
+    color: rgb(35, 35, 35);
+    margin-bottom: 12px;
+}
+
+.feature-card > p {
+    font-size: 15px;
+    color: rgb(105, 105, 105);
+    line-height: 1.6;
+}
+
+.feature-info {
+    border-top: 1px solid rgb(220, 218, 210);
+    margin-top: 25px;
+    padding-top: 15px;
+}
+
+.feature-info h2 {
+    color: rgb(104, 65, 157);
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+.feature-info p {
+    color: rgb(130, 130, 130);
+    font-size: 13px;
+}
+.feature-card:hover {
+    transform: translateY(-5px);
+    transition: 0,3;
+}
+.header-banner {
+    width: 90%;
+    margin: 55px auto;
+    padding: 30px;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(127, 34, 254);
+    border-radius: 22px;
+}
+
+.header-text h4 {
+    font-size: 16px;
+    color: rgb(221, 214, 255);
+    margin-bottom: 12px;
+}
+
+.header-text h2 {
+    font-size: 30px;
+    color: rgb(255, 255, 255);
+    margin-bottom: 12px;
+}
+
+.header-text p {
+    font-size: 15px;
+    color: rgb(237, 233, 254);
+}
+
+.header-btn {
+    height: 60px;
+    margin-top: 40px;
+    padding: 15px 30px;
+    background-color: rgb(255, 255, 255);
+    color: rgb(112, 8, 231);
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+}
+.header-btn:hover {
+    background-color: rgb(239, 231, 255);
+}
+ 
+
+
+.reviews-header {
+    text-align: center;
+    padding: 70px 20px 60px;
+}
+
+.reviews-header h2 {
+    font-size: 40px;
+    color: rgb(51, 51, 51);
+}
+
+.reviews-header h2 span {
+    color: rgb(127, 34, 254);
+}
+
+.reviews-header p {
+    font-size: 20px;
+}
+
+.reviews-container {
+    width: 85%;
+    margin: auto;
+    display: flex;
+    gap: 40px;
+}
+
+.rating-box {
+    width: 30%;
+    padding: 30px;
+    box-sizing: border-box;
+    border: 2px solid rgb(229, 231, 235);
+    border-radius: 22px;
+    text-align: center;
+    align-self: flex-start;
+    position: sticky;
+    top: 20px;
+}
+
+.rating-box h1 {
+    font-size: 60px;
+    margin: 0;
+}
+
+img.big-stars {
+    width: 28px;
+}
+
+.bar-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.bar-row span {
+    width: 40px;
+}
+
+.bar {
+    width: 100%;
+    height: 12px;
+    background-color: rgb(229, 231, 235);
+    border-radius: 10px;
+}
+
+.bar div {
+    height: 12px;
+    background-color: rgb(240, 177, 0);
+    border-radius: 10px;
+}
+
+.rating {
+    display: flex;
+    justify-content: space-around;
+    border-top: 1px solid rgb(210, 210, 210);
+    margin-top: 25px;
+    padding-top: 15px;
+}
+
+.reviews-list {
+    width: 70%;
+    text-align: center;
+}
+
+.review-card {
+    padding: 35px;
+    margin-bottom: 25px;
+    border: 2px solid rgb(229, 231, 235);
+    border-radius: 18px;
+    text-align: left;
+}
+
+.review-top {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.user-img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border: 2px solid rgb(166, 132, 255);
+    border-radius: 50%;
+}
+
+.user-info h3,
+.user-info p {
+    margin: 0 0 6px;
+}
+
+.user-info div.stars {
+    display: inline-block;
+}
+
+img.stars {
+    width: 18px;
+}
+
+.review-date {
+    margin-left: auto;
+    text-align: right;
+    font-size: 14px;
+}
+
+.review-date span {
+    background-color: rgb(237, 233, 254);
+    color: rgb(93, 14, 192);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.review-text {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.load-btn {
+    padding: 18px 35px;
+    margin: 20px 0 50px;
+    background-color: rgb(142, 81, 255);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.load-btn:hover {
+    background-color: rgb(127, 34, 254);
+    transform: translateY(-5px);
+}
+.setup-header {
+    text-align: center;
+    padding: 70px 20px 60px;
+}
+
+.setup-header h2 {
+    font-size: 40px;
+    color: rgb(51, 51, 51);
+}
+
+.setup-header h2 span {
+    color: rgb(127, 34, 254);
+}
+
+.setup-container {
+    width: 85%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.product-card {
+    width: 25%;
+    padding: 25px;
+    box-sizing: border-box;
+    background-color: white;
+    border: 2px solid rgb(229, 231, 235);
+    border-radius: 22px;
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+.product-img {
+    position: relative;
+}
+
+.product-img img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.product-img span {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    color: white;
+    font-size: 13px;
+}
+
+.green1 {
+    background-color: rgb(0, 187, 167);
+}
+
+.green2 {
+    background-color: rgb(0, 201, 80);
+}
+
+.blue {
+    background-color: rgb(0, 184, 219);
+}
+
+.orange {
+    background-color: rgb(255, 105, 0);
+}
+
+.product-card p {
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.product-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.product-bottom h4 {
+    font-size: 24px;
+}
+
+.product-bottom button {
+    padding: 12px 18px;
+    background-color: rgb(142, 81, 255);
+    color: white;
+    border: none;
+    border-radius: 30px;
+}
+
+.view-box {
+    text-align: center;
+    padding: 50px 0;
+}
+
+.view-btn {
+    padding: 18px 35px;
+    background-color: transparent;
+    color: rgb(112, 8, 231);
+    border: 2px solid rgb(127, 34, 254);
+    border-radius: 40px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.view-btn:hover{
+    background-color: rgb(201, 185, 225);
+    transform: translateY(-5px);
+}
+.footer {
+    background-color: rgb(16, 23, 40);
+    color: white;
+    padding: 70px 9% 30px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    padding-bottom: 50px;
+    border-bottom: 1px solid rgb(30, 41, 57);
+}
+
+.footer-about {
+    width: 25%;
+}
+
+.footer-about p {
+    line-height: 1.7;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    width: 45px;
+}
+
+.social {
+    display: flex;
+    gap: 15px;
+}
+
+.social a {
+    width: 45px;
+    height: 45px;
+    background-color: rgb(30, 41, 57);
+    border-radius: 8px;
+    text-align: center;
+}
+
+.social img {
+    width: 20px;
+    height: 20px;
+    margin-top: 12px;
+}
+
+.footer-links {
+    width: 20%;
+}
+
+.footer-links a {
+    display: flex;
+    color: rgb(153, 161, 175);
+    text-decoration: none;
+    margin-bottom: 18px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 30px;
+    font-size: 14px;
+}
+
+.payment {
+    display: flex;
+    gap: 20px;
+}
+
+.payment img {
+    height: 40px;
+}
